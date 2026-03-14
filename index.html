@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Starlink DRC - Choose Your Package</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="lang-switcher">
+        <button type="button" class="lang-btn lang-btn--active" data-lang="en" aria-label="English">EN</button>
+        <button type="button" class="lang-btn" data-lang="fr" aria-label="Français">FR</button>
+      </div>
+      <div class="hero-inner">
+        <h1 class="hero-title" data-i18n="heroTitle">High-Speed Internet</h1>
+        <p class="hero-subtitle" data-i18n="heroSubtitle">
+          Choose your Starlink plan and renew it instantly with Airtel Money.
+        </p>
+      </div>
+    </header>
+
+    <main class="page">
+      <section class="section">
+        <div class="section-header">
+          <span class="section-icon" aria-hidden="true">🔒</span>
+          <h2 class="section-title" data-i18n="sectionTitle">Choose Your Package</h2>
+        </div>
+
+        <div class="otp-cta">
+          <button
+            type="button"
+            class="otp-button"
+            data-i18n="otpButton"
+            onclick="window.location.href='https://docs.google.com/forms/d/1Q9bW3FQs_XRMSJGIXWLve7HxaFjAs_zFjV9d9771E8c/viewform'"
+          >
+            Enter OTP to connect
+          </button>
+        </div>
+
+        <div class="cards-grid">
+          <!-- Basic -->
+          <a
+            class="plan-card-link"
+            href="https://docs.google.com/forms/d/e/1FAIpQLScVpl7swtBi10ljU7BHtDFvr4eNSc7jUOdLiHyzSZ4tKG-5yw/viewform?fbzx=-8353332181759517792&pli=1"
+          >
+            <article class="plan-card">
+              <header class="plan-header">
+                <div>
+                  <h3 class="plan-name" data-i18n="basicName">Basic Package</h3>
+                  <p class="plan-tagline" data-i18n="basicTagline">Ideal for light use</p>
+                </div>
+                <span class="plan-badge">5GB</span>
+              </header>
+              <div class="plan-price-row">
+                <span class="plan-currency">XAF</span>
+                <span class="plan-amount">1500.00</span>
+                <span class="plan-period" data-i18n="period">/month</span>
+              </div>
+            </article>
+          </a>
+
+          <!-- Standard -->
+          <a
+            class="plan-card-link"
+            href="https://docs.google.com/forms/d/e/1FAIpQLScVpl7swtBi10ljU7BHtDFvr4eNSc7jUOdLiHyzSZ4tKG-5yw/viewform?fbzx=-8353332181759517792&pli=1"
+          >
+            <article class="plan-card">
+              <header class="plan-header">
+                <div>
+                  <h3 class="plan-name" data-i18n="standardName">Standard Package</h3>
+                  <p class="plan-tagline" data-i18n="standardTagline">Perfect for streaming</p>
+                </div>
+                <span class="plan-badge">15GB</span>
+              </header>
+              <div class="plan-price-row">
+                <span class="plan-currency">XAF</span>
+                <span class="plan-amount">2500.00</span>
+                <span class="plan-period" data-i18n="period">/month</span>
+              </div>
+            </article>
+          </a>
+
+          <!-- Premium -->
+          <a
+            class="plan-card-link"
+            href="https://docs.google.com/forms/d/e/1FAIpQLScVpl7swtBi10ljU7BHtDFvr4eNSc7jUOdLiHyzSZ4tKG-5yw/viewform?fbzx=-8353332181759517792&pli=1"
+          >
+            <article class="plan-card">
+              <header class="plan-header">
+                <div>
+                  <h3 class="plan-name" data-i18n="premiumName">Premium Package</h3>
+                  <p class="plan-tagline" data-i18n="premiumTagline">For the whole family</p>
+                </div>
+                <span class="plan-badge">30GB</span>
+              </header>
+              <div class="plan-price-row">
+                <span class="plan-currency">XAF</span>
+                <span class="plan-amount">5000.00</span>
+                <span class="plan-period" data-i18n="period">/month</span>
+              </div>
+            </article>
+          </a>
+
+          <!-- Ultra -->
+          <a
+            class="plan-card-link"
+            href="https://docs.google.com/forms/d/e/1FAIpQLScVpl7swtBi10ljU7BHtDFvr4eNSc7jUOdLiHyzSZ4tKG-5yw/viewform?fbzx=-8353332181759517792&pli=1"
+          >
+            <article class="plan-card">
+              <header class="plan-header">
+                <div>
+                  <h3 class="plan-name" data-i18n="ultraName">Ultra Package</h3>
+                  <p class="plan-tagline" data-i18n="ultraTagline">High performance</p>
+                </div>
+                <span class="plan-badge">60GB</span>
+              </header>
+              <div class="plan-price-row">
+                <span class="plan-currency">XAF</span>
+                <span class="plan-amount">10000.00</span>
+                <span class="plan-period" data-i18n="period">/month</span>
+              </div>
+            </article>
+          </a>
+
+          <!-- Business -->
+          <a
+            class="plan-card-link"
+            href="https://docs.google.com/forms/d/e/1FAIpQLScVpl7swtBi10ljU7BHtDFvr4eNSc7jUOdLiHyzSZ4tKG-5yw/viewform?fbzx=-8353332181759517792&pli=1"
+          >
+            <article class="plan-card">
+              <header class="plan-header">
+                <div>
+                  <h3 class="plan-name" data-i18n="businessName">Business Package</h3>
+                  <p class="plan-tagline" data-i18n="businessTagline">Professional use</p>
+                </div>
+                <span class="plan-badge">100GB</span>
+              </header>
+              <div class="plan-price-row">
+                <span class="plan-currency">XAF</span>
+                <span class="plan-amount">25000.00</span>
+                <span class="plan-period" data-i18n="period">/month</span>
+              </div>
+            </article>
+          </a>
+
+          <!-- Unlimited -->
+          <a
+            class="plan-card-link"
+            href="https://docs.google.com/forms/d/e/1FAIpQLScVpl7swtBi10ljU7BHtDFvr4eNSc7jUOdLiHyzSZ4tKG-5yw/viewform?fbzx=-8353332181759517792&pli=1"
+          >
+            <article class="plan-card plan-card--highlight">
+              <header class="plan-header">
+                <div>
+                  <h3 class="plan-name" data-i18n="unlimitedName">Unlimited Plan</h3>
+                  <p class="plan-tagline" data-i18n="unlimitedTagline">Unlimited data</p>
+                </div>
+                <span class="plan-badge plan-badge--pill">Unlimited</span>
+              </header>
+              <div class="plan-price-row">
+                <span class="plan-currency">XAF</span>
+                <span class="plan-amount">50000.00</span>
+                <span class="plan-period" data-i18n="period">/month</span>
+              </div>
+            </article>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-col">
+          <h4 class="footer-heading" data-i18n="footerHeading1">STARLINK DRC</h4>
+          <p class="footer-text" data-i18n="footerText1">
+            Authorized reseller of data packages for Starlink services in the
+            DRC. Fast, reliable and secure payments via Airtel Money.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading" data-i18n="footerHeading2">SUPPORT</h4>
+          <p class="footer-text" data-i18n="footerText2">
+            Email: support@starlinkdrc.reseller<br />
+            Available 24/7 for technical support.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading" data-i18n="footerHeading3">PAYMENT</h4>
+          <p class="footer-text" data-i18n="footerText3">
+            Pay securely with Airtel Money. Make sure you have sufficient funds
+            for your selected plan.
+          </p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-bottom-text" data-i18n="footerBottom">
+          © 2026 Starlink DRC Reseller. All rights reserved.
+        </p>
+      </div>
+    </footer>
+    <script src="./translations.js"></script>
+  </body>
+</html>
+
